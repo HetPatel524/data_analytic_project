@@ -1,0 +1,75 @@
+E-Commerce Sales Analysis & Dashboard (Superstore Dataset)
+🔍 Project Overview
+
+This project analyzes the Superstore sales dataset to uncover key business insights, trends, and opportunities using Python and Power BI/Tableau. It covers complete data analysis: cleaning, EDA, visualizations, and an interactive dashboard.
+
+🛠️ Tools & Technologies
+
+Python (Pandas, NumPy, Matplotlib, Seaborn)
+
+VS Code
+
+Power BI / Tableau
+
+Plotly (optional)
+
+📁 Project Structure
+Superstore-Analysis/
+│
+├── data/
+├── scripts/
+├── visuals/
+└── README.md
+
+🔧 Steps Performed
+1. Data Cleaning
+
+Handled encoding issues
+
+Converted date columns
+
+Removed duplicates
+
+Created Profit Margin
+
+Added Shipping Delay feature
+
+2. Exploratory Data Analysis
+
+Monthly sales trend
+
+Profit by category
+
+Sales by region
+
+Top 10 products
+
+Shipping delay patterns
+
+📈 Key Insights
+
+✔ Technology category drives highest profit
+✔ West region has strongest sales
+✔ Some furniture products are loss-making
+✔ Shipping delays vary widely—opportunity for operational improvement
+
+📊 Dashboard Includes
+
+Executive summary
+
+Sales & profit trends
+
+Customer segments
+
+Geographic insights
+
+Product performance
+
+📦 How to Run the Project
+pip install pandas numpy matplotlib seaborn
+python scripts/main_analysis.py
+
+👤 Author
+
+HET PATEL
+Data Analyst Portfolio Project
