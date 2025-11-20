@@ -1,15 +1,13 @@
-# ============================
 #   Superstore Sales Analysis
-# ============================
 
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
 import plotly.express as px
 
-# --------------------------------------
+
 # 1. LOAD DATA
-# --------------------------------------
+
 print("Loading dataset...")
 df = pd.read_csv(r"C:\Users\mitki\Desktop\Superstore-Analysis\Data\superstore_sales.csv", encoding="latin1")
 
@@ -19,9 +17,8 @@ print("\nDataset info:")
 print(df.info())
 
 
-# --------------------------------------
 # 2. CLEAN THE DATA
-# --------------------------------------
+
 print("\nCleaning dataset...")
 
 # Convert to datetime
@@ -41,9 +38,7 @@ print("\nCleaning complete!")
 print(df.head())
 
 
-# --------------------------------------
 # 3. EXPLORATORY DATA ANALYSIS (EDA)
-# --------------------------------------
 
 print("\nRunning EDA...")
 
@@ -106,9 +101,8 @@ plt.close()
 print("\nEDA complete! Visuals saved in /visuals folder.")
 
 
-# --------------------------------------
 # 4. EXPORT CLEANED DATA
-# --------------------------------------
+
 df.to_csv(r"C:\Users\mitki\Desktop\Superstore-Analysis\Data/superstore_cleaned.csv", index=False)
 print("Cleaned dataset exported to data/superstore_cleaned.csv")
 
